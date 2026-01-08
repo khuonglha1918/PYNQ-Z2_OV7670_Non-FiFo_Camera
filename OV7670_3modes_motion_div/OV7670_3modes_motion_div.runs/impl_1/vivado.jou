@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Dec 24 12:36:24 2025
+# Process ID         : 18680
+# Current directory  : D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.runs/impl_1
+# Command line       : vivado.exe -log design_1_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source design_1_wrapper.tcl -notrace
+# Log file           : D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.runs/impl_1/design_1_wrapper.vdi
+# Journal file       : D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.runs/impl_1\vivado.jou
+# Running On         : DESKTOP-JGLSMSD
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500HX
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16886 MB
+# Swap memory        : 12884 MB
+# Total Virtual      : 29771 MB
+# Available Virtual  : 16194 MB
+#-----------------------------------------------------------
+source design_1_wrapper.tcl -notrace

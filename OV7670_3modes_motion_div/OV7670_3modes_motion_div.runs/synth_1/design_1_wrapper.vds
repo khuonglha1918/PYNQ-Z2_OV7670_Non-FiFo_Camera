@@ -1,0 +1,641 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Dec 24 12:35:22 2025
+# Process ID         : 6120
+# Current directory  : D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.runs/synth_1
+# Command line       : vivado.exe -log design_1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
+# Log file           : D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.runs/synth_1/design_1_wrapper.vds
+# Journal file       : D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.runs/synth_1\vivado.jou
+# Running On         : DESKTOP-JGLSMSD
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500HX
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16886 MB
+# Swap memory        : 12884 MB
+# Total Virtual      : 29771 MB
+# Available Virtual  : 16868 MB
+#-----------------------------------------------------------
+source design_1_wrapper.tcl -notrace
+CRITICAL WARNING: [Board 49-59] Failed to parse board part file D:/Vivado/2025.1/data/boards/board_files\zybo-z7-20\A.0\board.xml
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 613.172 ; gain = 248.805
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/hdmi_tx_1.0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Vivado/2025.1/Vivado/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.cache/ip 
+Command: read_checkpoint -auto_incremental -incremental D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top design_1_wrapper -part xc7z020clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 10680
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1357.555 ; gain = 494.305
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-11065] parameter 'CTRLTOKEN0' becomes localparam in 'encode' with formal parameter declaration list [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:145]
+WARNING: [Synth 8-11065] parameter 'CTRLTOKEN1' becomes localparam in 'encode' with formal parameter declaration list [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:146]
+WARNING: [Synth 8-11065] parameter 'CTRLTOKEN2' becomes localparam in 'encode' with formal parameter declaration list [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:147]
+WARNING: [Synth 8-11065] parameter 'CTRLTOKEN3' becomes localparam in 'encode' with formal parameter declaration list [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:148]
+INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'design_1' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/synth/design_1.v:13]
+INFO: [Synth 8-6157] synthesizing module 'design_1_clk_wiz_0_0' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0.v:67]
+INFO: [Synth 8-6157] synthesizing module 'design_1_clk_wiz_0_0_clk_wiz' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0_clk_wiz.v:67]
+INFO: [Synth 8-6157] synthesizing module 'IBUF' [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:76868]
+INFO: [Synth 8-6155] done synthesizing module 'IBUF' (0#1) [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:76868]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_ADV' [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:89421]
+	Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter CLKFBOUT_MULT_F bound to: 62.375000 - type: double 
+	Parameter CLKFBOUT_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKFBOUT_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKIN1_PERIOD bound to: 8.000000 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 3.000000 - type: double 
+	Parameter CLKOUT0_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT0_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT0_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKOUT1_DIVIDE bound to: 15 - type: integer 
+	Parameter CLKOUT1_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT1_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT1_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKOUT2_DIVIDE bound to: 46 - type: integer 
+	Parameter CLKOUT2_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT2_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT2_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKOUT4_CASCADE bound to: FALSE - type: string 
+	Parameter COMPENSATION bound to: ZHOLD - type: string 
+	Parameter DIVCLK_DIVIDE bound to: 7 - type: integer 
+	Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_ADV' (0#1) [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:89421]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:2678]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:2678]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_clk_wiz_0_0_clk_wiz' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0_clk_wiz.v:67]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_clk_wiz_0_0' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0.v:67]
+INFO: [Synth 8-6157] synthesizing module 'design_1_hdmi_tx_0_0' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_hdmi_tx_0_0/synth/design_1_hdmi_tx_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'hdmi_tx_v1_0' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/hdmi_tx_v1_0.v:70]
+INFO: [Synth 8-6157] synthesizing module 'srldelay' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/srldelay.v:70]
+INFO: [Synth 8-6157] synthesizing module 'SRL16E' [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:158612]
+INFO: [Synth 8-6155] done synthesizing module 'SRL16E' (0#1) [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:158612]
+INFO: [Synth 8-6155] done synthesizing module 'srldelay' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/srldelay.v:70]
+INFO: [Synth 8-6157] synthesizing module 'encode' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:79]
+INFO: [Synth 8-6155] done synthesizing module 'encode' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:79]
+INFO: [Synth 8-6157] synthesizing module 'encode__parameterized0' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:79]
+INFO: [Synth 8-6155] done synthesizing module 'encode__parameterized0' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:79]
+INFO: [Synth 8-6157] synthesizing module 'encode__parameterized1' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:79]
+INFO: [Synth 8-6155] done synthesizing module 'encode__parameterized1' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:79]
+INFO: [Synth 8-6157] synthesizing module 'serdes_10_to_1' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/serdes_10_to_1.v:43]
+INFO: [Synth 8-6157] synthesizing module 'OSERDESE2' [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:108512]
+INFO: [Synth 8-6155] done synthesizing module 'OSERDESE2' (0#1) [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:108512]
+INFO: [Synth 8-6157] synthesizing module 'OSERDESE2__parameterized0' [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:108512]
+INFO: [Synth 8-6155] done synthesizing module 'OSERDESE2__parameterized0' (0#1) [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:108512]
+INFO: [Synth 8-6155] done synthesizing module 'serdes_10_to_1' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/serdes_10_to_1.v:43]
+INFO: [Synth 8-6157] synthesizing module 'OBUFDS' [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:104275]
+INFO: [Synth 8-6155] done synthesizing module 'OBUFDS' (0#1) [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:104275]
+INFO: [Synth 8-6155] done synthesizing module 'hdmi_tx_v1_0' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/hdmi_tx_v1_0.v:70]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_hdmi_tx_0_0' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_hdmi_tx_0_0/synth/design_1_hdmi_tx_0_0.v:53]
+INFO: [Synth 8-638] synthesizing module 'design_1_proc_sys_reset_0_0' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_proc_sys_reset_0_0/synth/design_1_proc_sys_reset_0_0.vhd:74]
+	Parameter C_FAMILY bound to: zynq - type: string 
+	Parameter C_EXT_RST_WIDTH bound to: 4 - type: integer 
+	Parameter C_AUX_RST_WIDTH bound to: 4 - type: integer 
+	Parameter C_EXT_RESET_HIGH bound to: 1'b1 
+	Parameter C_AUX_RESET_HIGH bound to: 1'b0 
+	Parameter C_NUM_BUS_RST bound to: 1 - type: integer 
+	Parameter C_NUM_PERP_RST bound to: 1 - type: integer 
+	Parameter C_NUM_INTERCONNECT_ARESETN bound to: 1 - type: integer 
+	Parameter C_NUM_PERP_ARESETN bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'proc_sys_reset' declared at 'd:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1243' bound to instance 'U0' of component 'proc_sys_reset' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_proc_sys_reset_0_0/synth/design_1_proc_sys_reset_0_0.vhd:139]
+INFO: [Synth 8-638] synthesizing module 'proc_sys_reset' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1302]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-113] binding component instance 'FDRE_inst' to cell 'FDRE' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1371]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-113] binding component instance 'FDRE_BSR' to cell 'FDRE' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1387]
+	Parameter INIT bound to: 1'b0 
+INFO: [Synth 8-113] binding component instance 'FDRE_BSR_N' to cell 'FDRE' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1413]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-113] binding component instance 'FDRE_PER' to cell 'FDRE' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1436]
+	Parameter INIT bound to: 1'b0 
+INFO: [Synth 8-113] binding component instance 'FDRE_PER_N' to cell 'FDRE' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1460]
+INFO: [Synth 8-638] synthesizing module 'lpf' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:821]
+INFO: [Synth 8-3491] module 'SRL16' declared at 'D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:158596' bound to instance 'POR_SRL_I' of component 'SRL16' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:873]
+INFO: [Synth 8-6157] synthesizing module 'SRL16' [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:158596]
+INFO: [Synth 8-6155] done synthesizing module 'SRL16' (0#1) [D:/Vivado/2025.1/Vivado/scripts/rt/data/unisim_comp.v:158596]
+	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
+	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+	Parameter SRC_INPUT_REG bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at 'D:/Vivado/2025.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'ACT_HI_EXT' of component 'xpm_cdc_single' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:944]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_single' [D:/Vivado/2025.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_single' (0#1) [D:/Vivado/2025.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
+	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+	Parameter SRC_INPUT_REG bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at 'D:/Vivado/2025.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'ACT_LO_AUX' of component 'xpm_cdc_single' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1015]
+INFO: [Synth 8-256] done synthesizing module 'lpf' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:821]
+INFO: [Synth 8-638] synthesizing module 'sequence_psr' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:304]
+INFO: [Synth 8-638] synthesizing module 'upcnt_n' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:126]
+INFO: [Synth 8-256] done synthesizing module 'upcnt_n' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:126]
+INFO: [Synth 8-256] done synthesizing module 'sequence_psr' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:304]
+INFO: [Synth 8-256] done synthesizing module 'proc_sys_reset' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1302]
+INFO: [Synth 8-256] done synthesizing module 'design_1_proc_sys_reset_0_0' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_proc_sys_reset_0_0/synth/design_1_proc_sys_reset_0_0.vhd:74]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'design_1_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/synth/design_1.v:101]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'design_1_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/synth/design_1.v:101]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'design_1_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/synth/design_1.v:101]
+WARNING: [Synth 8-7071] port 'peripheral_aresetn' of module 'design_1_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/synth/design_1.v:101]
+WARNING: [Synth 8-7023] instance 'proc_sys_reset_0' of module 'design_1_proc_sys_reset_0_0' has 10 connections declared, but only 6 given [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/synth/design_1.v:101]
+INFO: [Synth 8-6157] synthesizing module 'design_1_top_0_0' [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_top_0_0/synth/design_1_top_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'top' [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/top.v:1]
+	Parameter H_ACTIVE bound to: 1280 - type: integer 
+	Parameter H_FP bound to: 110 - type: integer 
+	Parameter H_SYNC bound to: 40 - type: integer 
+	Parameter H_BP bound to: 220 - type: integer 
+	Parameter H_TOTAL bound to: 1650 - type: integer 
+	Parameter V_ACTIVE bound to: 720 - type: integer 
+	Parameter V_FP bound to: 5 - type: integer 
+	Parameter V_SYNC bound to: 5 - type: integer 
+	Parameter V_BP bound to: 20 - type: integer 
+	Parameter V_TOTAL bound to: 750 - type: integer 
+	Parameter FB_W bound to: 320 - type: integer 
+	Parameter FB_H bound to: 240 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'timing_generator' [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/timing_generator.v:1]
+	Parameter H_ACTIVE bound to: 1280 - type: integer 
+	Parameter H_FP bound to: 110 - type: integer 
+	Parameter H_SYNC bound to: 40 - type: integer 
+	Parameter H_BP bound to: 220 - type: integer 
+	Parameter H_TOTAL bound to: 1650 - type: integer 
+	Parameter V_ACTIVE bound to: 720 - type: integer 
+	Parameter V_FP bound to: 5 - type: integer 
+	Parameter V_SYNC bound to: 5 - type: integer 
+	Parameter V_BP bound to: 20 - type: integer 
+	Parameter V_TOTAL bound to: 750 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timing_generator' (0#1) [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/timing_generator.v:1]
+INFO: [Synth 8-6157] synthesizing module 'button_debouncer' [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/button_debouncer.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'button_debouncer' (0#1) [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/button_debouncer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'fps_counter' [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/fps_counter.v:1]
+	Parameter CLK24_FREQ bound to: 24000000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'fps_counter' (0#1) [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/fps_counter.v:1]
+INFO: [Synth 8-6157] synthesizing module 'frame_buffer' [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/frame_buffer.v:1]
+	Parameter FB_W bound to: 320 - type: integer 
+	Parameter FB_H bound to: 240 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'frame_buffer' (0#1) [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/frame_buffer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'camera_capture' [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/camera_capture.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'camera_capture' (0#1) [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/camera_capture.v:1]
+INFO: [Synth 8-6157] synthesizing module 'osd_generator' [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/osd_generator.v:1]
+	Parameter H_ACTIVE bound to: 1280 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'osd_generator' (0#1) [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/osd_generator.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sccb_configurator' [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/sccb_configurator.v:1]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/sccb_configurator.v:99]
+INFO: [Synth 8-6155] done synthesizing module 'sccb_configurator' (0#1) [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/sccb_configurator.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'top' (0#1) [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/src/top.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_top_0_0' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_top_0_0/synth/design_1_top_0_0.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'design_1' (0#1) [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/synth/design_1.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_wrapper' (0#1) [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
+WARNING: [Synth 8-6014] Unused sequential element ade_q_reg was removed.  [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:174]
+WARNING: [Synth 8-6014] Unused sequential element ade_reg_reg was removed.  [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:175]
+WARNING: [Synth 8-6014] Unused sequential element ade_reg_q_reg was removed.  [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:176]
+WARNING: [Synth 8-6014] Unused sequential element ade_reg_qq_reg was removed.  [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:177]
+WARNING: [Synth 8-6014] Unused sequential element adin_q_reg was removed.  [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:184]
+WARNING: [Synth 8-6014] Unused sequential element adin_reg_reg was removed.  [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:185]
+WARNING: [Synth 8-6014] Unused sequential element ade_q_reg was removed.  [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:174]
+WARNING: [Synth 8-6014] Unused sequential element ade_reg_reg was removed.  [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:175]
+WARNING: [Synth 8-6014] Unused sequential element ade_reg_q_reg was removed.  [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:176]
+WARNING: [Synth 8-6014] Unused sequential element ade_reg_qq_reg was removed.  [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:177]
+WARNING: [Synth 8-6014] Unused sequential element adin_q_reg was removed.  [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:184]
+WARNING: [Synth 8-6014] Unused sequential element adin_reg_reg was removed.  [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ipshared/afa8/hdl/encode.v:185]
+WARNING: [Synth 8-7129] Port src_clk in module xpm_cdc_single is either unconnected or has no load
+WARNING: [Synth 8-7129] Port adin[3] in module encode__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port adin[2] in module encode__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port adin[1] in module encode__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port adin[0] in module encode__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ade in module encode__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port adin[3] in module encode is either unconnected or has no load
+WARNING: [Synth 8-7129] Port adin[2] in module encode is either unconnected or has no load
+WARNING: [Synth 8-7129] Port adin[1] in module encode is either unconnected or has no load
+WARNING: [Synth 8-7129] Port adin[0] in module encode is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ade in module encode is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1482.570 ; gain = 619.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1482.570 ; gain = 619.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1482.570 ; gain = 619.320
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1482.570 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 6 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0_board.xdc] for cell 'design_1_i/clk_wiz_0/inst'
+Finished Parsing XDC File [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0_board.xdc] for cell 'design_1_i/clk_wiz_0/inst'
+Parsing XDC File [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0.xdc] for cell 'design_1_i/clk_wiz_0/inst'
+Finished Parsing XDC File [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0.xdc] for cell 'design_1_i/clk_wiz_0/inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_proc_sys_reset_0_0/design_1_proc_sys_reset_0_0_board.xdc] for cell 'design_1_i/proc_sys_reset_0/U0'
+Finished Parsing XDC File [d:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.gen/sources_1/bd/design_1/ip/design_1_proc_sys_reset_0_0/design_1_proc_sys_reset_0_0_board.xdc] for cell 'design_1_i/proc_sys_reset_0/U0'
+INFO: [Timing 38-2] Deriving generated clocks
+Parsing XDC File [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.srcs/constrs_1/new/pin_map.xdc]
+Finished Parsing XDC File [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.srcs/constrs_1/new/pin_map.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.srcs/constrs_1/new/pin_map.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.runs/synth_1/dont_touch.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.runs/synth_1/dont_touch.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Vivado/2025.1/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-1714] 2 XPM XDC files have been applied to the design.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1576.414 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  SRL16 => SRL16E: 1 instance 
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1576.414 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1576.414 ; gain = 713.164
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1576.414 ; gain = 713.164
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1576.414 ; gain = 713.164
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'sccb_configurator'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                      00000000001 |                             0000
+              INIT_DELAY |                      00000000010 |                             0001
+                   START |                      00000000100 |                             0010
+                SEND_BIT |                      00000001000 |                             0011
+              SEND_BIT_H |                      00000010000 |                             0100
+                     ACK |                      00000100000 |                             0101
+                   ACK_H |                      00001000000 |                             0110
+                    STOP |                      00010000000 |                             0111
+                  STOP_H |                      00100000000 |                             1000
+                NEXT_REG |                      01000000000 |                             1001
+                    DONE |                      10000000000 |                             1010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'sccb_configurator'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1576.414 ; gain = 713.164
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 2     
+	   2 Input   25 Bit       Adders := 1     
+	   2 Input   24 Bit       Adders := 1     
+	   2 Input   17 Bit       Adders := 2     
+	   2 Input   11 Bit       Adders := 1     
+	   2 Input   10 Bit       Adders := 2     
+	   3 Input   10 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 3     
+	   3 Input    9 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 2     
+	   5 Input    5 Bit       Adders := 6     
+	   4 Input    5 Bit       Adders := 3     
+	   8 Input    4 Bit       Adders := 6     
+	   2 Input    4 Bit       Adders := 4     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   2 Input      1 Bit         XORs := 42    
++---Registers : 
+	               25 Bit    Registers := 1     
+	               24 Bit    Registers := 1     
+	               17 Bit    Registers := 3     
+	               16 Bit    Registers := 2     
+	               11 Bit    Registers := 1     
+	               10 Bit    Registers := 5     
+	                9 Bit    Registers := 5     
+	                8 Bit    Registers := 13    
+	                6 Bit    Registers := 2     
+	                5 Bit    Registers := 3     
+	                4 Bit    Registers := 12    
+	                3 Bit    Registers := 3     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 65    
++---RAMs : 
+	            1200K Bit	(76800 X 16 bit)          RAMs := 1     
++---Muxes : 
+	  11 Input   24 Bit        Muxes := 1     
+	   2 Input   17 Bit        Muxes := 3     
+	   2 Input   16 Bit        Muxes := 2     
+	  11 Input   11 Bit        Muxes := 1     
+	   2 Input   11 Bit        Muxes := 2     
+	   3 Input   11 Bit        Muxes := 1     
+	   5 Input   10 Bit        Muxes := 3     
+	   2 Input   10 Bit        Muxes := 8     
+	   2 Input    9 Bit        Muxes := 6     
+	   2 Input    8 Bit        Muxes := 16    
+	  11 Input    8 Bit        Muxes := 1     
+	   4 Input    8 Bit        Muxes := 3     
+	   8 Input    7 Bit        Muxes := 37    
+	   3 Input    7 Bit        Muxes := 1     
+	  10 Input    7 Bit        Muxes := 1     
+	  16 Input    7 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 1     
+	   8 Input    6 Bit        Muxes := 4     
+	   2 Input    5 Bit        Muxes := 16    
+	   8 Input    5 Bit        Muxes := 3     
+	   4 Input    4 Bit        Muxes := 4     
+	  11 Input    4 Bit        Muxes := 1     
+	  11 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 32    
+	  11 Input    1 Bit        Muxes := 13    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP fb_rd_addr_reg0, operation Mode is: (C:0x13f)+((D:0xf0)+A)*(B:0x140).
+DSP Report: operator fb_rd_addr_reg0 is absorbed into DSP fb_rd_addr_reg0.
+DSP Report: operator fb_rd_addr_reg1 is absorbed into DSP fb_rd_addr_reg0.
+DSP Report: operator fb_rd_addr_reg2 is absorbed into DSP fb_rd_addr_reg0.
+WARNING: [Synth 8-7129] Port src_clk in module xpm_cdc_single is either unconnected or has no load
+WARNING: [Synth 8-3332] Sequential element (FDRE_inst) is unused and will be removed from module proc_sys_reset.
+WARNING: [Synth 8-3332] Sequential element (BSR_OUT_DFF[0].FDRE_BSR) is unused and will be removed from module proc_sys_reset.
+WARNING: [Synth 8-3332] Sequential element (ACTIVE_LOW_BSR_OUT_DFF[0].FDRE_BSR_N) is unused and will be removed from module proc_sys_reset.
+WARNING: [Synth 8-3332] Sequential element (ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N) is unused and will be removed from module proc_sys_reset.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__0) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__1) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__2) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__3) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__4) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__5) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__6) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__7) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__8) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__9) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__10) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__11) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__12) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__13) is unused and will be removed from module design_1_top_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/fb/frame_buf_reg_mux_sel_a_pos_1__14) is unused and will be removed from module design_1_top_0_0.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1631.793 ; gain = 768.543
+---------------------------------------------------------------------------------
+ Sort Area is  fb_rd_addr_reg0_0 : 0 0 : 254 254 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------------+----------------+---------------+----------------+
+|Module Name       | RTL Object     | Depth x Width | Implemented As | 
++------------------+----------------+---------------+----------------+
+|sccb_configurator | reg_rom        | 32x16         | LUT            | 
+|osd_generator     | char_id_static | 32x5          | LUT            | 
+|sccb_configurator | reg_rom        | 32x16         | LUT            | 
++------------------+----------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++-----------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name      | RTL Object            | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-----------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|design_1_i/top_0 | inst/fb/frame_buf_reg | 75 K x 16(NO_CHANGE)   | W |   | 75 K x 16(WRITE_FIRST) |   | R | Port A and B     | 0      | 48     | 
++-----------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+----------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping                      | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+----------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|top         | (C:0x13f)+((D:0xf0)+A)*(B:0x140) | 17     | 9      | 9      | 8      | 17     | 0    | 0    | 0    | 0    | 0     | 0    | 0    | 
++------------+----------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1749.871 ; gain = 886.621
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1754.191 ; gain = 890.941
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++-----------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name      | RTL Object            | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-----------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|design_1_i/top_0 | inst/fb/frame_buf_reg | 75 K x 16(NO_CHANGE)   | W |   | 75 K x 16(WRITE_FIRST) |   | R | Port A and B     | 0      | 48     | 
++-----------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_12 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_13 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_14 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_15 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_0__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_1__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_2__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_3__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_4__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_5__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_6__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_7__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_8__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_9__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_10__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_11__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_12__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_13__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_14__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance design_1_i/top_0/inst/fb/frame_buf_reg_1_15__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 1782.816 ; gain = 919.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1995.023 ; gain = 1131.773
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1995.023 ; gain = 1131.773
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1995.023 ; gain = 1131.773
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1995.023 ; gain = 1131.773
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1995.988 ; gain = 1132.738
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1995.988 ; gain = 1132.738
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|top         | C+D+A*B     | 17     | 9      | 9      | 8      | 17     | 0    | 0    | 0    | 0    | 0     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----------+------+
+|      |Cell       |Count |
++------+-----------+------+
+|1     |BUFG       |     4|
+|2     |CARRY4     |    28|
+|3     |DSP48E1    |     1|
+|4     |LUT1       |    51|
+|5     |LUT2       |   125|
+|6     |LUT3       |    77|
+|7     |LUT4       |   112|
+|8     |LUT5       |   191|
+|9     |LUT6       |   300|
+|10    |MMCME2_ADV |     1|
+|11    |MUXF7      |    10|
+|12    |MUXF8      |     1|
+|13    |OSERDESE2  |     8|
+|15    |RAMB36E1   |    48|
+|18    |SRL16      |     1|
+|19    |SRL16E     |    27|
+|20    |FDCE       |   456|
+|21    |FDPE       |     7|
+|22    |FDRE       |   125|
+|23    |FDSE       |     3|
+|24    |IBUF       |    15|
+|25    |OBUF       |     4|
+|26    |OBUFDS     |     4|
+|27    |OBUFT      |     1|
++------+-----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1995.988 ; gain = 1132.738
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 6 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:20 ; elapsed = 00:00:26 . Memory (MB): peak = 1995.988 ; gain = 1038.895
+Synthesis Optimization Complete : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1995.988 ; gain = 1132.738
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1995.988 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 94 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2008.785 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  SRL16 => SRL16E: 1 instance 
+
+Synth Design complete | Checksum: 6243d3c3
+INFO: [Common 17-83] Releasing license: Synthesis
+159 Infos, 39 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:30 ; elapsed = 00:00:35 . Memory (MB): peak = 2008.785 ; gain = 1380.629
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2008.785 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/FPT_JetKing/Sem_2/EOS_Project/OV7670_3modes_motion_div/OV7670_3modes_motion_div/OV7670_3modes_motion_div.runs/synth_1/design_1_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 24 12:36:18 2025...
